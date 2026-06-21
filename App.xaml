@@ -1,0 +1,9 @@
+﻿<Application x:Class="testui.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:testui"
+             StartupUri="LoadingWindow.xaml">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>

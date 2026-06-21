@@ -1,0 +1,72 @@
+﻿<Page x:Class="testui.ActivitiesPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Background="#F5F5F5">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- ================= TOP BAR ================= -->
+        <Border Background="White"
+                Padding="12"
+                Margin="10"
+                CornerRadius="12"
+                BorderBrush="#E6E8EC"
+                BorderThickness="1">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <!-- Search box -->
+                <TextBox x:Name="SearchBox"
+                         Height="38"
+                         Padding="10,0"
+                         VerticalContentAlignment="Center"
+                         Background="#F3F4F6"
+                         BorderThickness="0"
+                         FontSize="13"
+                         Margin="0,0,10,0"
+                         />
+
+                <!-- Search button -->
+                <Button Grid.Column="1"
+                        Content="Search"
+                        Width="90"
+                        Height="38"
+                        Margin="0,0,10,0"
+                        Background="#5B8CFF"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Cursor="Hand"/>
+
+                <!-- Add button -->
+                <Button Grid.Column="2"
+                        Content="New"
+                        Width="90"
+                        Height="38"
+                        Background="#1B1D23"
+                        Foreground="White"
+                        BorderThickness="0"
+                        Cursor="Hand"/>
+            </Grid>
+
+        </Border>
+
+        <!-- ================= LIST ================= -->
+        <ScrollViewer Grid.Row="1"
+                      Margin="10"
+                      VerticalScrollBarVisibility="Auto">
+
+            <StackPanel x:Name="ActivitiesPanel"/>
+
+        </ScrollViewer>
+
+    </Grid>
+</Page>
